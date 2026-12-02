@@ -31,7 +31,7 @@ Version:	7.8.0
 Release:	1
 License:	BSD
 Group:		Sciences/Computer science
-URL:		https://computation.llnl.gov/projects/%{name}
+URL:		https://computing.llnl.gov/projects/sundials
 Source0:	https://github.com/LLNL/%{name}/releases/download/v%{version}/%{name}-%{version}.tar.gz
 
 BuildRequires:	cmake
