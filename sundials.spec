@@ -142,8 +142,8 @@ export FC=gfortran
 	-DENABLE_KLU:BOOL=ON \
 	-DKLU_INCLUDE_DIR:PATH=%{_includedir}/suitesparse \
 	-DKLU_LIBRARY_DIR:PATH=%{_libdir} \
-	-DEXAMPLES_INSTALL_PATH:PATH=%{_datadir}/%{name}/examples \
-	-DEXAMPLES_ENABLE_CXX:BOOL=ON \
+	-DSUNDIALS_EXAMPLES_INSTALL_PATH:PATH=%{_datadir}/%{name}/examples \
+	-DSUNDIALS_ENABLE_CXX_EXAMPLES:BOOL=ON \
 	-DCMAKE_C_STANDARD=17 \
 	-GNinja
 %ninja_build
