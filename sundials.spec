@@ -109,6 +109,7 @@ This package contains development files for %{name}.
 %{_includedir}/nvector
 %{_includedir}/sunadaptcontroller
 %{_includedir}/sundials
+%{_includedir}/sundomeigest
 %{_includedir}/sunadjointcheckpointscheme
 %{_includedir}/sunlinsol
 %{_includedir}/sunmatrix
